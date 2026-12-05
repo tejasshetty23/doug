@@ -8,33 +8,21 @@
 //  Empty it (`` ``) to go back to reading the published sheet.
 // ============================================================
 
-// Stake export, 2026-11-03 19:03 UTC
-export default `rank,user_name,campaign_code,total_wagered_amount (USD),total_weighted_amount (USD)
-1,zzjgisfepi524,6G8H0fdY,"$2,666.09","$2,666.09"
-2,Japalionsh,6G8H0fdY,"$1,324.96","$1,324.96"
-3,Gyomei9,6G8H0fdY,$795.59,$795.59
-4,Zeldris78,6G8H0fdY,$585.65,$585.65
-5,CaponesMoney,6G8H0fdY,$436.51,$436.51
-6,Dutch9,6G8H0fdY,$63.90,$63.90
-7,Hicke9,6G8H0fdY,$42.75,$42.75
-8,Jackal6767,6G8H0fdY,$39.91,$39.91
-9,Nexvian4921,6G8H0fdY,$12.85,$12.85
-10,Ratmodecodes,6G8H0fdY,$5.43,$5.43
-11,Scabby34,6G8H0fdY,$1.91,$1.91
-12,iamverybadgirl,6G8H0fdY,$0.00,$0.00
-13,Gregneg,6G8H0fdY,$0.00,$0.00
-14,TiaraSaleh20,6G8H0fdY,$0.00,$0.00
-15,lisasexyboi,6G8H0fdY,$0.00,$0.00
-16,govinda849,6G8H0fdY,$0.00,$0.00
-17,wysonratmode,6G8H0fdY,$0.00,$0.00
-18,higino01,6G8H0fdY,$0.00,$0.00
-19,Odelijoe,6G8H0fdY,$0.00,$0.00
-20,Blogger000,6G8H0fdY,$0.00,$0.00
-21,DaveyIkuta2,6G8H0fdY,$0.00,$0.00
-22,Sanemi97,6G8H0fdY,$0.00,$0.00
-23,Zenit9,6G8H0fdY,$0.00,$0.00
-24,nellyhere,6G8H0fdY,$0.00,$0.00
-25,AldousNogle0,6G8H0fdY,$0.00,$0.00
-26,FranciscoFa3,6G8H0fdY,$0.00,$0.00
-27,TiaraSaleh2,6G8H0fdY,$0.00,$0.00
+// Stake export, 2026-12-04 07:15 UTC
+export default `rank,user_name,campaign_code,total_wagered_amount (USD),total_weighted_amount (USD),last_updated_at
+1,Timmy308,6G8H0fdY,"$84,194.36","$84,194.36",2026-12-04T01:25:18.483Z
+2,Japalionsh,6G8H0fdY,"$4,252.22","$2,394.24",2026-12-04T01:25:18.483Z
+3,zzjgisfepi524,6G8H0fdY,"$14,234.89","$1,479.09",2026-12-04T01:25:18.483Z
+4,lisasexyboi,6G8H0fdY,"$6,883.79",$688.38,2026-12-04T01:25:18.483Z
+5,Dutch9,6G8H0fdY,"$5,500.28",$644.40,2026-12-04T01:25:18.483Z
+6,Xtrafresh232,6G8H0fdY,$365.51,$365.50,2026-12-04T01:25:18.483Z
+7,Zeldris78,6G8H0fdY,$364.47,$364.47,2026-12-04T01:25:18.483Z
+8,Zyrqon36,6G8H0fdY,$466.24,$319.30,2026-12-04T01:25:18.483Z
+9,CaponesMoney,6G8H0fdY,$369.48,$106.07,2026-12-04T01:25:18.483Z
+10,Danika22,6G8H0fdY,$56.93,$23.39,2026-12-04T01:25:18.483Z
+11,astraella,6G8H0fdY,$2.58,$2.58,2026-12-04T01:25:18.483Z
+12,GodAnlord35,6G8H0fdY,$12.07,$1.21,2026-12-04T01:25:18.483Z
+13,higino01,6G8H0fdY,$0.58,$0.06,2026-12-04T01:25:18.483Z
+14,Zenit9,6G8H0fdY,$0.11,$0.01,2026-12-04T01:25:18.483Z
+15,Amfofmi,6G8H0fdY,$0.00,$0.00,2026-12-04T01:25:18.483Z
 `;

@@ -85,8 +85,11 @@ function rowsFromCsv(text, source) {
   const norm = (h) => String(h).toLowerCase().replace(/[^a-z]/g, "");
   const col = (...needles) => header.findIndex((h) => needles.some((n) => norm(h).includes(n)));
   const iUser = col("username", "user");
-  // note "wagered" never matches "total_weighted_amount" - different word
-  const iWager = col("wagered", "wager");
+  // Rank on Stake's weighted amount, which is what its own leaderboard ranks
+  // by: low-edge games count for less than their full bet. The published sheet
+  // has no weighted column, so it falls back to plain "Wagered".
+  const iWeighted = col("weighted");
+  const iWager = iWeighted >= 0 ? iWeighted : col("wagered", "wager");
   // a private sheet answers with a login page, which has none of these columns
   if (iUser < 0 || iWager < 0) {
     throw new Error(
@@ -138,15 +141,15 @@ export async function getLeaderboard() {
 }
 
 // ---- Race window -------------------------------------------
-// Keep these in step with the sheet's tab name ("2026-10-08 to 2026-11-08").
+// Currently Dec 1 2026 to Jan 1 2027.
 // Each race gets its own tab, so when a new one starts: update both dates AND
 // point LEADERBOARD_CSV_URL at the new tab's published link.
 //
 // The countdown, the race label, the rules card and the bonus perk all read
 // from here, so these two lines are the only place a race window is set.
 export const RACE = {
-  start: "2026-10-08T00:00:00Z",
-  end: "2026-11-08T00:00:00Z",
+  start: "2026-12-01T00:00:00Z",
+  end: "2027-01-01T00:00:00Z",
 };
 
 export function raceEndsAt() {
@@ -156,10 +159,10 @@ export function raceEndsAt() {
 const day = (d) =>
   new Date(d).toLocaleString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 
-/** "Oct 8 – Nov 8" */
+/** "Dec 1 – Jan 1" */
 export const raceLabel = () => `${day(RACE.start)} – ${day(RACE.end)}`;
 
-/** "Nov 8" */
+/** "Jan 1" */
 export const raceEndLabel = () => day(RACE.end);
 
 // whole dollars stay clean ("$250"); real wagers keep their cents ("$548.38")

@@ -74,6 +74,10 @@ How it behaves:
 - Columns are matched by header name, ignoring case, spaces and underscores
   (`User Name`, `user_name` and `USERNAME` all work), so column order doesn't
   matter. `$1,234.56`-style amounts are parsed and blank rows skipped.
+- Players are ranked on Stake's **weighted** amount when the data has that
+  column, since that's what Stake's own leaderboard ranks by (low-edge games
+  count for less than the full bet). The published sheet has no weighted
+  column, so it falls back to `Wagered`.
 - The sheet is re-read at most every 5 minutes. The home podium and the
   leaderboard page both update from it.
 - Names are masked on the server (`iamverybadgirl` → `ia***rl`), so full
@@ -90,7 +94,7 @@ Prize pool is `$500`, split down to 5th place:
 | $250 | $120 | $70 | $40 | $20 |
 
 **Race dates** live in `RACE` in [`app/lib/leaderboard.js`](app/lib/leaderboard.js),
-currently Oct 8 → Nov 8 2026, and should match the sheet's tab name. The
+currently Dec 1 2026 → Jan 1 2027. The
 countdown targets `RACE.end` (00:00 UTC). Each race gets its own tab, and a
 published link points at one tab only, so when a new race starts:
 

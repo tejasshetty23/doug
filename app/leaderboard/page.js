@@ -82,7 +82,7 @@ export default async function Leaderboard() {
             {[
               [fmtMoney(PRIZE_POOL), "Prize pool"],
               [`${PRIZES.length}`, "Paid places"],
-              [fmtMoney(totalWagered), "Total wagered"],
+              [fmtMoney(totalWagered), "Total weighted"],
             ].map(([n, l], i) => (
               <Reveal key={l} className="card stat" delay={i * 90}>
                 <div className="n gtext">{n}</div>
@@ -114,7 +114,7 @@ export default async function Leaderboard() {
               <div className="trow thead">
                 <span>Rank</span>
                 <span>Player</span>
-                <span className="t-hide">Wagered</span>
+                <span className="t-hide">Weighted</span>
                 <span className="t-head-r">Prize</span>
               </div>
               <div className="tbody">
@@ -133,7 +133,9 @@ export default async function Leaderboard() {
           <Reveal className="shead" delay={140} style={{ marginTop: 34 }}>
             <p style={{ fontSize: 14 }}>
               Not on the board yet? Sign up on {sponsor.lbSite} under code{" "}
-              <strong>{sponsor.code}</strong> and your wagers start counting immediately.
+              <strong>{sponsor.code}</strong> and your wagers start counting immediately. The board
+              ranks by weighted wager, the same figure Stake's own leaderboard uses, so
+              some games count for less than their full bet.
             </p>
           </Reveal>
         </div>

@@ -11,7 +11,7 @@ export default function Podium({ rows, bounce = false }) {
         <Reveal key={r.rank} className={`p-item ${CLASS[r.rank]}`} delay={i * 90}>
           <div className="medal">{r.rank}</div>
           <div className="p-user">{r.username}</div>
-          <div className="p-wager">{fmtMoney(r.wagered)} wagered</div>
+          <div className="p-wager">{fmtMoney(r.wagered)} weighted</div>
           <div className="p-prize gtext">{fmtMoney(r.prize)}</div>
         </Reveal>
       ))}
