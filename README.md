@@ -94,7 +94,7 @@ Prize pool is `$500`, split down to 5th place:
 | $250 | $120 | $70 | $40 | $20 |
 
 **Race dates** live in `RACE` in [`app/lib/leaderboard.js`](app/lib/leaderboard.js),
-currently Dec 1 2026 → Jan 1 2027. The
+currently Nov 11 → Dec 11 2026. The
 countdown targets `RACE.end` (00:00 UTC). Each race gets its own tab, and a
 published link points at one tab only, so when a new race starts:
 

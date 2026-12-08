@@ -141,15 +141,15 @@ export async function getLeaderboard() {
 }
 
 // ---- Race window -------------------------------------------
-// Currently Dec 1 2026 to Jan 1 2027.
+// Currently Nov 11 to Dec 11 2026.
 // Each race gets its own tab, so when a new one starts: update both dates AND
 // point LEADERBOARD_CSV_URL at the new tab's published link.
 //
 // The countdown, the race label, the rules card and the bonus perk all read
 // from here, so these two lines are the only place a race window is set.
 export const RACE = {
-  start: "2026-12-01T00:00:00Z",
-  end: "2027-01-01T00:00:00Z",
+  start: "2026-11-11T00:00:00Z",
+  end: "2026-12-11T00:00:00Z",
 };
 
 export function raceEndsAt() {
@@ -159,10 +159,10 @@ export function raceEndsAt() {
 const day = (d) =>
   new Date(d).toLocaleString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 
-/** "Dec 1 – Jan 1" */
+/** "Nov 11 – Dec 11" */
 export const raceLabel = () => `${day(RACE.start)} – ${day(RACE.end)}`;
 
-/** "Jan 1" */
+/** "Dec 11" */
 export const raceEndLabel = () => day(RACE.end);
 
 // whole dollars stay clean ("$250"); real wagers keep their cents ("$548.38")
